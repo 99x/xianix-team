@@ -120,6 +120,7 @@ Each PR review runs in its own `git worktree` — an independent checkout backed
 |---|---|
 | `XIANS_SERVER_URL` | ACP endpoint, e.g. `https://api.agentri.ai` |
 | `XIANS_API_KEY` | API key for tenant authentication |
+| `OPENAI_API_KEY` | OpenAI key used to parse webhook payloads and run the supervisor chat agent (required — the console app exits at startup without it) |
 | `ANTHROPIC_API_KEY` | Anthropic key passed through to Claude Code |
 
 ### Optional

@@ -11,6 +11,9 @@ services:
       XIANS_SERVER_URL: ${XIANS_SERVER_URL}
       XIANS_API_KEY: ${XIANS_API_KEY}
 
+      # ── OpenAI (webhook payload extraction, supervisor chat) ──────────────
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+
       # ── Claude (Anthropic) ────────────────────────────────────────────────
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
 
