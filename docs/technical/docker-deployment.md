@@ -19,6 +19,9 @@ Create or verify `AgentTeam.Console/.env`:
 XIANS_SERVER_URL=https://api.agentri.ai
 XIANS_API_KEY=<your-xians-api-key>
 
+# OpenAI (webhook payload extraction, supervisor chat) — required at startup
+OPENAI_API_KEY=<your-openai-api-key>
+
 # Anthropic (Claude)
 ANTHROPIC_API_KEY=<your-anthropic-api-key>
 
